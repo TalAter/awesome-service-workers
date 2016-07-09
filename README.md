@@ -19,6 +19,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 - [Libraries and Tools](#libraries-and-tools)
 - [Videos](#videos)
 - [Case Studies](#case-studies)
+- [Communities](#communities)
 - [Specific Technologies](#specific-technologies)
   - [Background Sync](#background-sync)
   - [Installable Web Apps](#installable-web-apps)
@@ -63,6 +64,10 @@ If you want to contribute, please read the [contribution guidelines](contributin
 ## Case Studies
 
 - [Service Workers in Production](https://developers.google.com/web/showcase/case-study/service-workers-iowa) - A case-study about how Google I/O 2015 web app was built.
+
+## Communities
+
+- [Stack Overflow](https://stackoverflow.com/questions/tagged/service-worker) - A list of service worker tagged questions on Stack Overflow.
 
 ## Specific Technologies
 
