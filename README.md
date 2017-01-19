@@ -41,6 +41,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 
 - [Background Sync Spec](https://wicg.github.io/BackgroundSync/spec/) - The WIP spec for Background Sync.
 - [Service Workers - W3C Specification](https://www.w3.org/TR/service-workers/) - The official service workers spec.
+- [W3C Editor's Draft](https://slightlyoff.github.io/ServiceWorker/spec/service_worker/) - A public copy of the editors’ draft.
 
 ## Browser Support
 
