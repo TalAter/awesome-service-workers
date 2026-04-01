@@ -55,6 +55,7 @@ If you want to contribute, please read the [contribution guidelines](contributin
 - [sw-precache](https://github.com/GoogleChrome/sw-precache/) - Generates a service worker to cache your local App Shell resources.
 - [sw-offline-google-analytics](https://developers.google.com/web/updates/2016/07/offline-google-analytics) - A service worker helper library to retry offline Google Analytics requests when a connection is available.
 - [Workbox](https://developers.google.com/web/tools/workbox/) - a set of libraries and Node modules that make it easy to cache assets and take full advantage of features used to build progressive web apps.
+- [verifyfetch](https://github.com/hamzaydia/verifyfetch) - Service Worker that intercepts fetch requests and verifies file integrity using SRI hashes. Supports resumable downloads, chunked verification, and multi-CDN failover.
 
 ## Videos
 
