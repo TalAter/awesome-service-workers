@@ -9,6 +9,7 @@ A curated collection of service worker resources.
 
 If you want to contribute, please read the [contribution guidelines](contributing.md).
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for service worker workflow orchestration, automated PWA development management, and multi-agent coordination. MIT licensed.
 ## Contents
 
 - [Must Reads](#must-reads)
